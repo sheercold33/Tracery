@@ -1,0 +1,21 @@
+# Build artifacts
+app/target/
+dist/
+**/*.rs.bk
+
+# Private reference images, local captures, and internal notes
+checks/
+crashdumps/
+inbox/
+reference/
+Reference/
+app/shots/
+app/MECHANICS.md
+app/mechanics.json
+
+# Logs, crash dumps, and OS metadata
+*.log
+*.dmp
+.vscode/
+.DS_Store
+Thumbs.db
